@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#020617" />
+    <meta
+      name="description"
+      content="Neetesh Kumar is a Computer Science undergraduate and Java Full Stack Developer building premium web experiences with React, Node.js, Java, and scalable APIs."
+    />
+    <meta
+      name="keywords"
+      content="Neetesh Kumar, Java Full Stack Developer, MERN Stack Developer, React.js, Node.js, Portfolio, Computer Science Student"
+    />
+    <meta name="author" content="Neetesh Kumar" />
+    <meta property="og:title" content="Neetesh Kumar | Java Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Premium developer portfolio for a Computer Science student and Java Full Stack Developer."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Neetesh Kumar | Java Full Stack Developer</title>
+    <script>
+      (function () {
+        try {
+          const theme = localStorage.getItem('theme');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (error) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Neetesh Kumar",
+        "jobTitle": "Java Full Stack Developer",
+        "description": "Computer Science undergraduate building scalable full stack applications with React, Node.js, Java, REST APIs, and databases.",
+        "email": "mailto:dixitneetesh857@gmail.com",
+        "telephone": "+91-9580390655",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Jalaun",
+          "addressCountry": "India"
+        },
+        "sameAs": [
+          "https://github.com/neeteshdixit",
+          "https://www.linkedin.com/in/neetesh-dixit-1849442a1/",
+          "https://leetcode.com/u/bkAUEv0rgo/"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
