@@ -74,8 +74,8 @@ export function About() {
             <Reveal delay={0.3} direction="right">
               <div className="grid grid-cols-2 gap-6">
                 <div className="premium-glass p-6 rounded-3xl border border-white/10 text-center">
-                  <p className="text-3xl font-black text-primary mb-1">3+</p>
-                  <p className="text-[10px] font-mono text-text-muted uppercase tracking-widest">Internships</p>
+                  <p className="text-3xl font-black text-primary mb-1">5+</p>
+                  <p className="text-[10px] font-mono text-text-muted uppercase tracking-widest">Roles & Internships</p>
                 </div>
                 <div className="premium-glass p-6 rounded-3xl border border-white/10 text-center">
                   <p className="text-3xl font-black text-secondary mb-1">5+</p>

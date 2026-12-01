@@ -51,6 +51,8 @@ export const experienceIcons = {
   briefcase: FaBriefcase,
   spark: FaRocket,
   code: FaCode,
+  laptop: FaLaptopCode,
+  palette: FaPalette,
 };
 
 export const projectIcons = {

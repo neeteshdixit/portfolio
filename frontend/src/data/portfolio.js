@@ -18,6 +18,7 @@ export const navigation = [
 ];
 
 export const typingPhrases = [
+  'Frontend Developer',
   'Java Full Stack Developer',
   'MERN Stack Developer',
   'Problem Solver',
@@ -97,8 +98,31 @@ export const skills = [
 
 export const experience = [
   {
+    company: 'Dysank',
+    role: 'Frontend Developer',
+    duration: '4 Months',
+    icon: 'laptop',
+    bullets: [
+      'Built responsive and interactive user interfaces for production web applications',
+      'Developed reusable frontend components and maintained clean UI architecture',
+      'Collaborated on API integration and cross-browser UI performance',
+    ],
+  },
+  {
+    company: 'Build Brand Factor',
+    role: 'Freelance Developer',
+    type: 'Freelance',
+    icon: 'palette',
+    bullets: [
+      'Delivered custom, brand-aligned web experiences tailored to client goals',
+      'Designed and implemented responsive frontend layouts with modern UI polish',
+      'Managed end-to-end development, client iterations, and timely delivery',
+    ],
+  },
+  {
     company: 'Prodigy Infotech',
     role: 'Full Stack Web Development Intern',
+    type: 'Internship',
     icon: 'briefcase',
     bullets: [
       'Built responsive web applications',
@@ -109,6 +133,7 @@ export const experience = [
   {
     company: 'Unified Mentor',
     role: 'Full Stack / Frontend Development Intern',
+    type: 'Internship',
     icon: 'spark',
     bullets: [
       'Improved UI responsiveness by 30%',
@@ -119,6 +144,7 @@ export const experience = [
   {
     company: '1Stop',
     role: 'Java Full Stack Intern',
+    type: 'Internship',
     icon: 'code',
     bullets: [
       'Built backend services using Java',
